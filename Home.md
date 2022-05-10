@@ -1,2 +1,3 @@
-# Name|Address|Hobbies|Photo
-|-----|-------|-------|-----|> 
+|Name|Address|Hobbies|Photo|
+|----|-------|-------|-----|
+
